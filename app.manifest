@@ -1,0 +1,58 @@
+{
+    "dependencies": null,
+    "incompatibleApps": null,
+    "info": {
+        "author": [
+            {
+                "company": null,
+                "email": "ali.zemour@gmail.com",
+                "name": "Ali Zemour"
+            }
+        ],
+        "classification": {
+            "categories": [
+                "Utilities",
+                "IT Operations"
+            ],
+            "developmentStatus": "Production/Stable",
+            "intendedAudience": "IT Professionals"
+        },
+        "commonInformationModels": null,
+        "description": "Turns Excel workbooks and CSV files kept in SharePoint Online or OneDrive into Splunk lookups that stay up to date: the business keeps editing its spreadsheet (asset list, VIP users, allowed IPs, cost centers), the add-on reads it through Microsoft Graph when it changes, and replaces a KV Store lookup shared with every app, with clean column names, optional key column, and an audit of every sync. Entra ID app registration, proxy support, secrets stored encrypted.",
+        "id": {
+            "group": null,
+            "name": "TA-excel_sharepoint_lookup_sync_for_splunk",
+            "version": "1.2.0"
+        },
+        "license": {
+            "name": "Apache License 2.0",
+            "text": "LICENSES/LICENSE.txt",
+            "uri": "https://www.apache.org/licenses/LICENSE-2.0"
+        },
+        "privacyPolicy": {
+            "name": null,
+            "text": null,
+            "uri": null
+        },
+        "releaseDate": null,
+        "releaseNotes": {
+            "name": "README",
+            "text": "README.txt",
+            "uri": null
+        },
+        "title": "Excel and SharePoint Lookup Sync for Splunk"
+    },
+    "inputGroups": null,
+    "platformRequirements": null,
+    "schemaVersion": "2.0.0",
+    "supportedDeployments": [
+        "_standalone",
+        "_distributed",
+        "_search_head_clustering"
+    ],
+    "targetWorkloads": [
+        "_search_heads",
+        "_forwarders"
+    ],
+    "tasks": null
+}
